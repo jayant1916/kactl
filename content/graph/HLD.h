@@ -15,9 +15,7 @@
  */
 #pragma once
 
-#include "../data-structures/LazySegmentTree.h"
-
-const int N = 200000;
+const int N = 200020;
 int a[N];
 int seg[2 * N];
 int SZ;
